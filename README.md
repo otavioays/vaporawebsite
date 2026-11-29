@@ -1,6 +1,6 @@
 # Vapora website
 
-Frontend das seções **Início**, **Soluções**, **Como funciona** e **Economia** da Vapora, para distribuidoras e transportadoras.
+Frontend das seções **Início**, **Soluções**, **Como funciona**, **Economia** e **Dúvidas** da Vapora, para distribuidoras e transportadoras.
 
 ## Escopo desta versão
 
@@ -12,6 +12,7 @@ Frontend das seções **Início**, **Soluções**, **Como funciona** e **Economi
 - Seletor de segmento acessível por teclado, com conteúdo legível também sem JavaScript.
 - Seção Como funciona com três etapas e uma conversa estática, identificada como demonstração conceitual com dados fictícios.
 - Seção Economia com critérios para avaliar horas manuais, capacidade e redução efetiva de despesas.
+- Seção Dúvidas com seis respostas em controles expansíveis nativos, utilizáveis por teclado e sem JavaScript.
 - Prévia acessível da avaliação em modal, com preparação e cópia de um resumo local.
 - Layout responsivo, fonte Geist local, navegação por teclado e respeito a movimento reduzido.
 
@@ -24,6 +25,7 @@ O frontend não envia solicitações, não persiste dados e não usa CRM, APIs, 
     dist/assets/solutions.css     Layout da seção Soluções
     dist/assets/how-it-works.css  Layout da seção Como funciona
     dist/assets/economy.css       Layout da seção Economia
+    dist/assets/faq.css           Layout da seção Dúvidas
     dist/assets/main.js           Menu, segmentos e prévia da avaliação
     dist/assets/fonts/            Fonte local do design system
     dist/assets/hero-logistics.webp
@@ -55,4 +57,4 @@ Endereço público: https://otavioays.github.io/vaporawebsite/
 
 O design system fornecido, Ledger, orienta tipografia, proporções, navegação, contornos, raios e espaçamento. A paleta foi adaptada à Vapora: preto, branco e amarelo ácido. A implementação não depende do CDN Tailwind, do runtime UnicornStudio nem dos dados de demonstração do template.
 
-As demais seções serão implementadas em etapas posteriores. O menu atual reúne as seções Início, Soluções, Como funciona e Economia. O bloco sobre a rotina manual faz parte de Início, e Conhecer a proposta leva a Soluções.
+O fechamento comercial será implementado em uma etapa posterior. O menu atual reúne as seções Início, Soluções, Como funciona, Economia e Dúvidas. O bloco sobre a rotina manual faz parte de Início, e Conhecer a proposta leva a Soluções.

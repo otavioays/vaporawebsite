@@ -66,3 +66,13 @@ O layout editorial reúne a explicação à esquerda e os três resultados a ava
 O menu passa a seguir as seções principais aprovadas: Início, Soluções, Como funciona e Economia. A descrição da rotina manual permanece na primeira seção da narrativa, com a âncora rotina preservada.
 
 O destaque de navegação também reconhece o fim da página, para identificar a última seção mesmo quando uma janela alta impede que seu topo alcance a linha de ativação do menu.
+
+## Seção Dúvidas
+
+A quinta seção mantém as seis perguntas e respostas aprovadas: trabalho administrativo, estágio de contratação, ERP/TMS, exceções e erros, custos e avaliação do retorno. A copy preserva o estágio de desenvolvimento e trata a implantação como um escopo a avaliar.
+
+Cada resposta usa details e summary nativos. A primeira começa aberta; as demais podem ser abertas e fechadas independentemente, por clique ou teclado, inclusive sem JavaScript. O indicador de mais/menos é decorativo; o navegador fornece o estado expandido às tecnologias assistivas.
+
+O layout apresenta o título e a chamada de avaliação ao lado de uma lista com separadores discretos. Em telas pequenas, os blocos ficam em uma coluna. O novo item Dúvidas acompanha a navegação existente, e o CTA utiliza a mesma avaliação local.
+
+O destaque do menu considera a área superior de leitura da janela, com limite de 240 pixels, para acompanhar a seção também quando a expansão de uma resposta ajusta a posição da rolagem.

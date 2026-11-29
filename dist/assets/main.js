@@ -49,7 +49,9 @@ const navigationSections = sectionLinks.map((link) => document.querySelector(lin
 let navigationUpdateQueued = false;
 
 function updateCurrentSection() {
-  const threshold = window.innerWidth <= 760 ? 120 : 150;
+  // Treat the upper reading area as current, including after disclosure scroll anchoring.
+  const minimumThreshold = window.innerWidth <= 760 ? 120 : 150;
+  const threshold = Math.max(minimumThreshold, Math.min(window.innerHeight * .25, 240));
   let currentIndex = 0;
   navigationSections.forEach((section, index) => {
     if (section && section.getBoundingClientRect().top <= threshold) currentIndex = index;

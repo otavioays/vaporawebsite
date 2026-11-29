@@ -28,7 +28,6 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 120px; }
 body { margin: 0; background: var(--background); color: var(--text); font-family: var(--font); -webkit-font-smoothing: antialiased; }
-body.has-dialog { overflow: hidden; }
 body, button, input, select, textarea { font-size: 1rem; }
 button, input, select, textarea { font-family: inherit; }
 button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
@@ -128,37 +127,6 @@ button { border: 0; }
 .footer-brand .brand-wordmark { font-size: .875rem; letter-spacing: .17em; }
 .site-footer p { font-size: .8125rem; color: #989ca0; }
 .site-footer > span { margin-left: auto; font-size: .8125rem; color: var(--subtle); }
-
-/* Local-only assessment preview: no submission, storage, API or tracking. */
-.assessment-dialog { width: min(100% - 32px, 540px); max-height: min(90svh, 900px); padding: 0; border: 1px solid #30342b; border-radius: 24px; background: #0c0f11; color: var(--text); box-shadow: 0 30px 120px rgb(0 0 0 / 70%); overflow-x: hidden; overscroll-behavior: contain; }
-.assessment-dialog::backdrop { background: rgb(0 0 0 / 76%); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
-.dialog-content { padding: 38px; position: relative; }
-.dialog-close { position: absolute; top: 14px; right: 14px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: transparent; color: #b5b9b9; }
-.dialog-close:hover { background: rgb(255 255 255 / 6%); color: white; }
-.dialog-close svg { width: 21px; height: 21px; }
-.dialog-eyebrow { color: var(--accent); font-size: .8125rem; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 17px; }
-.assessment-dialog h2 { font-size: 2.5rem; font-weight: 350; letter-spacing: -.045em; line-height: 1.12; outline: none; }
-.dialog-description { color: var(--muted); font-size: 1rem; line-height: 1.65; margin: 20px 0 25px; }
-.form-field { display: flex; flex-direction: column; gap: 10px; margin-bottom: 22px; }
-.form-field label { color: #e0e3df; font-size: .875rem; line-height: 1.5; }
-.form-field select, .form-field textarea, .summary-text { width: 100%; background: #13171a; color: var(--text); border: 1px solid #353b3d; border-radius: 11px; padding: 13px 14px; font-size: 1rem; line-height: 1.5; }
-.form-field textarea { min-height: 120px; resize: vertical; max-height: 250px; }
-.form-field textarea::placeholder { color: #969da0; opacity: 1; }
-.select-wrap { position: relative; }
-.select-wrap select { appearance: none; -webkit-appearance: none; padding-right: 44px; cursor: pointer; }
-.select-wrap > svg { pointer-events: none; position: absolute; right: 15px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; color: #adb1ad; }
-.field-hint { color: #979e9f; font-size: .8125rem; line-height: 1.5; }
-.dialog-submit { width: 100%; margin-top: 3px; }
-.local-note { color: #969d9c; font-size: .75rem; text-align: center; margin-top: 14px; line-height: 1.6; }
-.result-icon { display: grid; place-items: center; width: 44px; height: 44px; color: var(--accent); background: rgb(229 255 0 / 8%); border: 1px solid rgb(229 255 0 / 22%); border-radius: 12px; margin-bottom: 15px; }
-.result-icon svg { width: 24px; height: 24px; }
-.assessment-result h3 { font-weight: 450; font-size: 1.5rem; letter-spacing: -.03em; outline: none; }
-.assessment-result > p:not(.local-note):not(.copy-status) { color: var(--muted); font-size: 1rem; line-height: 1.6; margin-top: 8px; }
-.summary-text { min-height: 210px; max-height: 320px; margin: 19px 0; resize: vertical; font-size: 1rem; }
-.result-actions { display: flex; gap: 10px; }
-.result-actions .button { flex: 1; min-height: 50px; padding-inline: 16px; }
-.copy-status { min-height: 22px; color: var(--accent); font-size: .8125rem; margin-top: 12px; line-height: 1.5; }
-.no-script-note { padding: 20px var(--gutter); color: var(--muted); font-size: .875rem; text-align: center; }
 
 @keyframes enter {
   from { opacity: 0; transform: translateY(16px); }
@@ -266,9 +234,6 @@ button { border: 0; }
   .closing-panel { padding: 26px; }
   .closing .button { width: 100%; font-size: .9375rem; padding-inline: 16px; }
   .closing h2 { font-size: 1.5rem; }
-  .dialog-content { padding: 30px 24px; }
-  .assessment-dialog h2 { font-size: 2.2rem; }
-  .result-actions .button { font-size: .875rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

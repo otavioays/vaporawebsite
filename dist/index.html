@@ -15,12 +15,14 @@
     <link rel="icon" href="./assets/vapora-mark.svg" type="image/svg+xml">
     <link rel="preload" href="./assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./assets/hero-logistics.webp" as="image" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="./assets/styles.css">
+    <link rel="stylesheet" href="./assets/styles.css?v=demo1">
     <link rel="stylesheet" href="./assets/solutions.css">
     <link rel="stylesheet" href="./assets/how-it-works.css">
     <link rel="stylesheet" href="./assets/economy.css">
     <link rel="stylesheet" href="./assets/faq.css">
-    <script src="./assets/main.js" defer></script>
+    <link rel="stylesheet" href="./assets/demo.css">
+    <script src="./assets/main.js?v=demo1" defer></script>
+    <script src="./assets/demo.js" type="module"></script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -41,10 +43,11 @@
           <a class="nav-link" href="#como-funciona">Como funciona</a>
           <a class="nav-link" href="#economia">Economia</a>
           <a class="nav-link" href="#duvidas">Dúvidas</a>
+          <a class="nav-link nav-demo-link" href="#demonstracao">Demonstração</a>
         </nav>
 
         <div class="navigation-actions">
-          <button class="button button-small button-nav" type="button" data-open-assessment>Avaliar minha operação</button>
+          <a class="button button-small button-nav" href="#demonstracao">Demonstração</a>
           <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-navigation">
             <span></span><span></span>
           </button>
@@ -68,10 +71,10 @@
           </h1>
           <p class="hero-description entrance">Estamos desenvolvendo a Vapora para assumir rotinas administrativas com agentes de IA. O objetivo é reduzir o custo do trabalho repetitivo e ampliar a capacidade de execução da sua empresa.</p>
           <div class="hero-actions entrance">
-            <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
+            <a class="button button-primary" href="#demonstracao">Ver demonstração</a>
             <a class="button button-secondary" href="#solucoes">Conhecer a proposta</a>
           </div>
-          <p class="hero-note entrance">Conte uma rotina que hoje depende de mensagens,<br class="wide-break"> planilhas e conferências.</p>
+          <p class="hero-note entrance">Consulte pedidos, confira pendências e experimente<br class="wide-break"> uma decisão no chat de demonstração.</p>
         </div>
 
         <figure class="hero-visual entrance">
@@ -140,7 +143,7 @@
             <p class="closing-eyebrow">O próximo passo começa com uma rotina.</p>
             <h2 id="closing-title">Antes da próxima contratação,<br>descubra quais dessas tarefas<br class="wide-break"> podem ser automatizadas.</h2>
           </div>
-          <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
+          <a class="button button-primary" href="#demonstracao">Ver demonstração</a>
         </div>
       </section>
 
@@ -218,7 +221,7 @@
 
         <div class="solutions-invitation">
           <p>Vamos avaliar qual dessas rotinas faz sentido automatizar primeiro na sua empresa.</p>
-          <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
+          <a class="button button-primary" href="#demonstracao">Ver demonstração</a>
         </div>
       </section>
       <section class="how-it-works section-shell" id="como-funciona" aria-labelledby="how-title">
@@ -279,7 +282,7 @@
             <h3>O trabalho delegado continua sob suas regras.</h3>
             <p>Na definição de cada rotina, vamos estabelecer o que pode ser executado, quais situações exigem aprovação e como as pendências serão acompanhadas.</p>
           </div>
-          <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
+          <a class="button button-primary" href="#demonstracao">Ver demonstração</a>
         </div>
       </section>
       <section class="economy section-shell" id="economia" aria-labelledby="economy-title">
@@ -311,9 +314,9 @@
         <div class="economy-invitation">
           <div class="economy-invitation-copy">
             <h3>Quanto custa repetir essa rotina todos os meses?</h3>
-            <p>Traga uma tarefa real da sua operação. Vamos entender o trabalho envolvido e o que seria necessário para avaliar uma alternativa.</p>
+            <p>Experimente uma rotina no minichat e veja como uma consulta pode se transformar em uma decisão acompanhada.</p>
           </div>
-          <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
+          <a class="button button-primary" href="#demonstracao">Ver demonstração</a>
         </div>
         <p class="economy-note">Tempo liberado, capacidade adicional e redução de despesas serão avaliados separadamente.</p>
       </section>
@@ -322,7 +325,7 @@
           <div class="faq-intro">
             <div class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Dúvidas</span></div>
             <h2 id="faq-title">O que você precisa saber <span>antes de delegar.</span></h2>
-            <button class="button button-secondary faq-assessment" type="button" data-open-assessment>Avaliar minha operação</button>
+            <a class="button button-secondary faq-assessment" href="#demonstracao">Ver demonstração</a>
           </div>
 
           <div class="faq-list">
@@ -383,6 +386,75 @@
           </div>
         </div>
       </section>
+      <section class="demo section-shell" id="demonstracao" aria-labelledby="demo-title">
+        <div class="demo-heading">
+          <div class="demo-intro">
+            <div class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Demonstração</span></div>
+            <h2 id="demo-title">Sua operação.<br><span>Sob o seu comando.</span></h2>
+          </div>
+          <p class="demo-description">Peça uma atualização. Confira uma pendência. Autorize o próximo passo. Experimente a ideia do Vapora Command em uma operação de exemplo.</p>
+        </div>
+
+        <div class="demo-workspace">
+          <header class="demo-toolbar">
+            <div class="demo-brand">
+              <img src="./assets/vapora-mark.svg" width="32" height="28" alt="">
+              <div><strong>Vapora Command</strong><span>Central de operação</span></div>
+            </div>
+            <div class="demo-toolbar-actions">
+              <span class="demo-badge">Dados fictícios</span>
+              <button class="demo-reset" type="button" id="demo-reset" aria-label="Reiniciar demonstração" data-demo-control disabled>Reiniciar</button>
+            </div>
+          </header>
+
+          <div class="demo-workspace-body">
+            <div class="demo-chat">
+              <div class="demo-messages" id="demo-messages" role="log" aria-label="Conversa de demonstração com a Vapora" aria-live="polite" aria-relevant="additions" tabindex="0">
+                <div class="demo-message demo-message-assistant">
+                  <p class="demo-speaker">Vapora</p>
+                  <p class="demo-message-text">Sou a Vapora. Nesta operação de exemplo, 12 pedidos já estão registrados e 2 precisam de aprovação.</p>
+                  <p class="demo-message-text">Pergunte sobre pedidos, estoque, frota ou entregas. Você também pode simular a aprovação de um pedido e acompanhar a mudança no quadro da operação.</p>
+                </div>
+              </div>
+              <div class="demo-prompts" id="demo-prompts">
+                <p class="demo-prompt-label">Experimente um comando</p>
+                <div class="demo-prompt-list">
+                  <button class="demo-prompt" type="button" data-demo-prompt="Resumo da operação" data-demo-control disabled>Resumo da operação</button>
+                  <button class="demo-prompt" type="button" data-demo-prompt="Ver pendências" data-demo-control disabled>Ver pendências</button>
+                  <button class="demo-prompt" type="button" data-demo-prompt="Acompanhar entregas" data-demo-control disabled>Acompanhar entregas</button>
+                </div>
+              </div>
+              <form class="demo-composer" id="demo-form" novalidate>
+                <div class="demo-input-row">
+                  <label class="sr-only" for="demo-input">Seu comando para a Vapora</label>
+                  <textarea id="demo-input" name="command" rows="1" maxlength="400" placeholder="Peça uma atualização ou dê uma instrução…" aria-describedby="demo-input-hint demo-disclaimer" data-demo-control disabled></textarea>
+                  <button class="button button-primary" id="demo-send" type="submit" data-demo-control disabled>Enviar</button>
+                </div>
+                <p class="demo-input-hint" id="demo-input-hint">Enter para enviar · Shift + Enter para uma nova linha</p>
+                <p class="demo-status" id="demo-status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+
+            <aside class="demo-operation" aria-labelledby="demo-operation-title">
+              <p class="demo-operation-eyebrow">Operação de exemplo</p>
+              <h3 id="demo-operation-title">Cada decisão aparece aqui.</h3>
+              <dl class="demo-metrics">
+                <div><dt>Registrados</dt><dd id="demo-registered">12</dd></div>
+                <div><dt>Para aprovar</dt><dd id="demo-pending">2</dd></div>
+                <div><dt>Em rota</dt><dd id="demo-deliveries">2</dd></div>
+              </dl>
+              <div class="demo-queue-heading"><h4>Pedidos de exemplo</h4><span>2 pedidos</span></div>
+              <ul class="demo-order-list" id="demo-order-list" aria-label="Pedidos da operação de exemplo">
+                <li class="demo-order"><div><strong>P1042</strong><span class="demo-order-status pending">Aprovação</span></div><p class="demo-order-client">Mercado Aurora</p><div class="demo-order-meta"><span>R$ 3.800,00</span><span>Desconto: 12%</span></div><button class="demo-order-open" type="button" data-demo-prompt="Ver pedido P1042" data-demo-control disabled>Ver no chat</button></li>
+                <li class="demo-order"><div><strong>P1043</strong><span class="demo-order-status pending">Aprovação</span></div><p class="demo-order-client">Atacado Central</p><div class="demo-order-meta"><span>R$ 2.460,00</span><span>Desconto: 15%</span></div><button class="demo-order-open" type="button" data-demo-prompt="Ver pedido P1043" data-demo-control disabled>Ver no chat</button></li>
+              </ul>
+              <p class="demo-operation-note">Descontos acima de 10% aguardam sua aprovação neste exemplo.</p>
+            </aside>
+          </div>
+        </div>
+        <p class="demo-disclaimer" id="demo-disclaimer">Demonstração interativa com respostas guiadas. As ações alteram somente os dados deste exemplo e são apagadas ao reiniciar ou recarregar a página.</p>
+        <noscript><p class="demo-noscript">Ative o JavaScript para conversar com a demonstração. Os dados de exemplo continuam disponíveis para leitura.</p></noscript>
+      </section>
     </main>
 
     <footer class="site-footer section-shell">
@@ -394,51 +466,5 @@
       <span>Logística e distribuição</span>
     </footer>
 
-    <dialog class="assessment-dialog" id="assessment-dialog" aria-labelledby="assessment-title" aria-describedby="assessment-description">
-      <div class="dialog-content">
-        <button class="dialog-close" type="button" aria-label="Fechar avaliação" data-close-assessment>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-        </button>
-        <p class="dialog-eyebrow">Sua operação</p>
-        <h2 id="assessment-title" tabindex="-1">Vamos começar<br>por uma rotina.</h2>
-        <p class="dialog-description" id="assessment-description">Nesta prévia, prepare um resumo para a conversa. Nenhuma informação será enviada.</p>
-        <form id="assessment-form">
-          <div class="form-field">
-            <label for="operation-type">Tipo de operação</label>
-            <div class="select-wrap">
-              <select id="operation-type" name="operation" required>
-                <option value="">Selecione sua operação</option>
-                <option value="Distribuidora">Distribuidora</option>
-                <option value="Transportadora">Transportadora</option>
-                <option value="Distribuição e transporte">Distribuição e transporte</option>
-                <option value="Outra operação">Outra operação</option>
-              </select>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
-            </div>
-          </div>
-          <div class="form-field">
-            <label for="routine-description">Qual rotina você quer automatizar primeiro?</label>
-            <textarea id="routine-description" name="routine" rows="4" required minlength="12" maxlength="600" placeholder="Ex.: receber pedidos pelo WhatsApp, conferir os itens e cadastrar no sistema." aria-describedby="routine-hint"></textarea>
-            <span class="field-hint" id="routine-hint">Conte o que chega, quais ferramentas usa e o que precisa estar pronto no final.</span>
-          </div>
-          <button class="button button-primary dialog-submit" type="submit">Preparar resumo</button>
-          <p class="local-note">O resumo fica somente nesta sessão do navegador.</p>
-        </form>
-        <section class="assessment-result" id="assessment-result" hidden aria-labelledby="result-title">
-          <div class="result-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></div>
-          <h3 id="result-title" tabindex="-1">Seu ponto de partida.</h3>
-          <p>Use este resumo para conversar sobre a sua operação.</p>
-          <label class="sr-only" for="assessment-summary">Resumo da operação</label>
-          <textarea id="assessment-summary" class="summary-text" readonly rows="7"></textarea>
-          <div class="result-actions">
-            <button class="button button-primary" type="button" id="copy-summary">Copiar resumo</button>
-            <button class="button button-secondary" type="button" id="edit-assessment">Editar</button>
-          </div>
-          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-          <p class="local-note">Nenhuma solicitação foi enviada. Este é um resumo preparado por você.</p>
-        </section>
-      </div>
-    </dialog>
-    <noscript><p class="no-script-note">Ative o JavaScript para abrir a prévia da avaliação. Você pode ler todo o conteúdo desta página sem ele.</p></noscript>
   </body>
 </html>

@@ -1,0 +1,276 @@
+/* A readable process and a clearly labelled conceptual command conversation. */
+.how-it-works {
+  padding-block: 24px 100px;
+}
+
+.how-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 100px;
+  margin-bottom: 46px;
+}
+
+.how-intro,
+.how-description,
+.how-step,
+.how-step-copy,
+.command-copy,
+.command-demo,
+.command-message,
+.how-control-copy {
+  min-width: 0;
+}
+
+.how-it-works .eyebrow {
+  font-size: .875rem;
+}
+
+.how-intro h2 {
+  margin-top: 24px;
+  font-size: clamp(2rem, 3.55vw, 3.1rem);
+  font-weight: 330;
+  letter-spacing: -.04em;
+  line-height: 1.19;
+}
+
+.how-intro h2 span {
+  display: block;
+}
+
+.how-intro h2 span:last-child {
+  color: #a5aaa6;
+}
+
+.how-description {
+  max-width: 460px;
+  padding-bottom: 5px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.how-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 30px 0;
+  border-block: 1px solid var(--line-strong);
+  list-style: none;
+}
+
+.how-step {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-inline: 34px;
+  border-left: 1px solid var(--line);
+}
+
+.how-step:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.how-step:last-child {
+  padding-right: 0;
+}
+
+.how-step-number {
+  color: var(--accent);
+  font-size: .875rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .08em;
+  line-height: 1.5;
+}
+
+.how-step-copy h3 {
+  margin-bottom: 12px;
+  color: var(--text);
+  font-size: 1.25rem;
+  font-weight: 450;
+  letter-spacing: -.025em;
+  line-height: 1.4;
+}
+
+.how-step-copy p {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.command-overview {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 92px;
+  margin-top: 64px;
+}
+
+.command-copy h3 {
+  max-width: 440px;
+  font-size: clamp(1.75rem, 2.5vw, 2.2rem);
+  font-weight: 350;
+  letter-spacing: -.035em;
+  line-height: 1.25;
+}
+
+.command-copy p {
+  max-width: 430px;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.command-demo {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-panel);
+  background: linear-gradient(135deg, #101511, #0b0d0f 65%);
+}
+
+.command-demo-label {
+  padding: 18px 26px;
+  border-bottom: 1px solid var(--line);
+  color: #bfc4ba;
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+.command-conversation {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding: 28px 30px 32px;
+}
+
+.command-message-user {
+  margin-left: 30px;
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-radius: 18px 18px 4px 18px;
+  background: rgb(255 255 255 / 3%);
+}
+
+.command-message-vapora {
+  margin-right: 24px;
+  padding-left: 19px;
+  border-left: 1px solid rgb(229 255 0 / 55%);
+}
+
+.command-speaker {
+  margin-bottom: 9px;
+  color: #b9bebb;
+  font-size: .875rem;
+  font-weight: 500;
+  letter-spacing: .065em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.command-message-vapora .command-speaker {
+  color: var(--accent);
+}
+
+.command-message-text {
+  color: #e0e3dc;
+  font-size: 1rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.how-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  margin-top: 44px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.how-control-copy {
+  max-width: 760px;
+}
+
+.how-control h3 {
+  margin-bottom: 12px;
+  font-size: 1.375rem;
+  font-weight: 400;
+  letter-spacing: -.025em;
+  line-height: 1.4;
+}
+
+.how-control p {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.how-control .button {
+  flex-shrink: 0;
+}
+
+@media (max-width: 1120px) {
+  .how-it-works { padding-bottom: 85px; }
+  .how-heading { gap: 60px; }
+  .how-step { padding-inline: 25px; }
+  .command-overview { gap: 54px; }
+  .command-conversation { padding: 25px; }
+  .command-message-user { margin-left: 16px; }
+  .command-message-vapora { margin-right: 8px; }
+  .how-control { gap: 36px; }
+}
+
+/* Keep the four navigation destinations on one line above the existing mobile menu. */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .navigation { gap: 14px; padding-left: 20px; padding-right: 12px; }
+  .nav-links { gap: 16px; }
+  .nav-link { white-space: nowrap; }
+  .button-nav { padding-inline: 14px; }
+}
+
+@media (max-width: 900px) {
+  .how-heading { gap: 40px; }
+  .how-intro h2 { font-size: 2.2rem; }
+  .how-step { padding-inline: 20px; }
+  .how-step-copy h3 { font-size: 1.125rem; }
+  .command-overview { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 36px; }
+  .command-copy h3 { font-size: 1.875rem; }
+  .command-demo-label { padding-inline: 22px; }
+  .command-conversation { padding: 23px; }
+  .command-message-user { margin-left: 0; padding: 16px 18px; }
+  .command-message-vapora { margin-right: 0; padding-left: 16px; }
+  .how-control { align-items: flex-start; flex-direction: column; gap: 24px; }
+}
+
+@media (max-width: 760px) {
+  .how-it-works { padding-block: 20px 65px; }
+  .how-heading { grid-template-columns: minmax(0, 1fr); gap: 25px; margin-bottom: 30px; }
+  .how-intro h2 { margin-top: 20px; font-size: clamp(2rem, 6vw, 2.8rem); }
+  .how-description { max-width: 600px; padding-bottom: 0; line-height: 1.75; }
+  .how-steps { grid-template-columns: minmax(0, 1fr); padding-block: 0; }
+  .how-step { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 18px; padding: 26px 0; border-left: 0; }
+  .how-step + .how-step { border-top: 1px solid var(--line); }
+  .how-step-number { padding-top: 3px; }
+  .how-step-copy h3 { margin-bottom: 10px; font-size: 1.25rem; }
+  .command-overview { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 42px; }
+  .command-copy h3 { max-width: 550px; font-size: clamp(1.75rem, 4.75vw, 2.2rem); }
+  .command-copy p { max-width: 600px; margin-top: 17px; line-height: 1.75; }
+  .command-demo { border-radius: 20px; }
+  .command-message-user { margin-left: 28px; }
+  .command-message-vapora { margin-right: 18px; }
+  .how-control { margin-top: 32px; padding-top: 26px; }
+}
+
+@media (max-width: 480px) {
+  .how-step { grid-template-columns: 1.5rem minmax(0, 1fr); gap: 14px; }
+  .how-step-copy h3 { font-size: 1.125rem; }
+  .command-demo-label { padding: 16px 19px; }
+  .command-conversation { gap: 22px; padding: 20px 18px 24px; }
+  .command-message-user { margin-left: 0; padding: 15px 16px; }
+  .command-message-vapora { margin-right: 0; padding-left: 15px; }
+  .how-control h3 { font-size: 1.25rem; }
+  .how-control .button { width: 100%; padding-inline: 16px; font-size: .9375rem; }
+}

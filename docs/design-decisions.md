@@ -48,3 +48,11 @@ A seção seguinte preserva a copy aprovada de Soluções. Um painel por segment
 O seletor Distribuidoras / Transportadoras reduz o volume de conteúdo mostrado de uma vez. Os controles aceitam clique, setas esquerda/direita e Home/End. Sem JavaScript, os dois segmentos permanecem visíveis. A navegação identifica a seção em leitura, e Conhecer a proposta passa a levar a Soluções.
 
 O layout mantém tipografia Geist, contornos finos, superfícies escuras e amarelo ácido nos controles. As tarefas são apresentadas como linhas de texto com separadores, sem criar um cartão para cada item. Os CTAs continuam abrindo a avaliação local já documentada.
+
+## Seção Como funciona
+
+A terceira seção conserva a copy aprovada e apresenta a execução proposta em três etapas: receber e organizar, conferir e executar, e mostrar o resultado. Uma lista ordenada mantém a sequência compreensível também sem estilos ou JavaScript.
+
+A conversa com a Vapora é uma ilustração estática da central de comando. O rótulo Demonstração conceitual · Dados fictícios permanece dentro do mesmo quadro, antes das mensagens. Os números da conversa pertencem somente ao exemplo, e a seção não ativa chat, microfone ou integração operacional.
+
+O fechamento explica como serão definidas as regras, as aprovações e o acompanhamento das pendências. O novo link Como funciona entra na navegação existente; a chamada para avaliação reutiliza o modal local.

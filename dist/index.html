@@ -17,6 +17,7 @@
     <link rel="preload" href="./assets/hero-logistics.webp" as="image" type="image/webp" fetchpriority="high">
     <link rel="stylesheet" href="./assets/styles.css">
     <link rel="stylesheet" href="./assets/solutions.css">
+    <link rel="stylesheet" href="./assets/how-it-works.css">
     <script src="./assets/main.js" defer></script>
   </head>
   <body>
@@ -36,6 +37,7 @@
           <a class="nav-link is-current" href="#inicio" aria-current="location">Início</a>
           <a class="nav-link" href="#rotina">A rotina</a>
           <a class="nav-link" href="#solucoes">Soluções</a>
+          <a class="nav-link" href="#como-funciona">Como funciona</a>
         </nav>
 
         <div class="navigation-actions">
@@ -213,6 +215,67 @@
 
         <div class="solutions-invitation">
           <p>Vamos avaliar qual dessas rotinas faz sentido automatizar primeiro na sua empresa.</p>
+          <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
+        </div>
+      </section>
+      <section class="how-it-works section-shell" id="como-funciona" aria-labelledby="how-title">
+        <div class="how-heading">
+          <div class="how-intro">
+            <div class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Como funciona</span></div>
+            <h2 id="how-title"><span>A informação entra.</span> <span>O trabalho segue.</span> <span>Você acompanha.</span></h2>
+          </div>
+          <p class="how-description">O fluxo que estamos construindo conecta a chegada das informações à execução das rotinas e ao acompanhamento do gestor.</p>
+        </div>
+
+        <ol class="how-steps" role="list" aria-label="Etapas do fluxo proposto">
+          <li class="how-step">
+            <span class="how-step-number" aria-hidden="true">01</span>
+            <div class="how-step-copy">
+              <h3>Receber e organizar</h3>
+              <p>Reunir as informações que chegam pelos canais definidos para a operação, como WhatsApp e registros dos funcionários.</p>
+            </div>
+          </li>
+          <li class="how-step">
+            <span class="how-step-number" aria-hidden="true">02</span>
+            <div class="how-step-copy">
+              <h3>Conferir e executar</h3>
+              <p>Aplicar as regras da empresa e realizar as ações autorizadas nos sistemas conectados, dentro do escopo contratado.</p>
+            </div>
+          </li>
+          <li class="how-step">
+            <span class="how-step-number" aria-hidden="true">03</span>
+            <div class="how-step-copy">
+              <h3>Mostrar o resultado</h3>
+              <p>Registrar o que foi feito, indicar o que ficou pendente e encaminhar as decisões que precisam de uma pessoa.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="command-overview">
+          <div class="command-copy">
+            <h3>Peça uma atualização. Receba uma visão do trabalho.</h3>
+            <p>A central de comando foi pensada para permitir que você consulte a operação e dê instruções por texto ou voz.</p>
+          </div>
+          <figure class="command-demo" aria-labelledby="command-demo-label">
+            <figcaption class="command-demo-label" id="command-demo-label">Demonstração conceitual · Dados fictícios</figcaption>
+            <div class="command-conversation">
+              <div class="command-message command-message-user">
+                <p class="command-speaker">Você</p>
+                <p class="command-message-text">Vapora, como ficaram os pedidos de hoje?</p>
+              </div>
+              <div class="command-message command-message-vapora">
+                <p class="command-speaker">Vapora</p>
+                <p class="command-message-text">Concluí o registro de 12 pedidos. Outros dois aguardam aprovação porque o desconto ultrapassa o limite definido. Posso mostrar os valores para sua revisão.</p>
+              </div>
+            </div>
+          </figure>
+        </div>
+
+        <div class="how-control">
+          <div class="how-control-copy">
+            <h3>O trabalho delegado continua sob suas regras.</h3>
+            <p>Na definição de cada rotina, vamos estabelecer o que pode ser executado, quais situações exigem aprovação e como as pendências serão acompanhadas.</p>
+          </div>
           <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
         </div>
       </section>

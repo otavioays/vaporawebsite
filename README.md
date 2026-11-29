@@ -1,6 +1,6 @@
 # Vapora website
 
-Frontend das seções **Início** e **Soluções** da Vapora, para distribuidoras e transportadoras.
+Frontend das seções **Início**, **Soluções** e **Como funciona** da Vapora, para distribuidoras e transportadoras.
 
 ## Escopo desta versão
 
@@ -10,6 +10,7 @@ Frontend das seções **Início** e **Soluções** da Vapora, para distribuidora
 - Chamada para avaliar uma operação.
 - Seção Soluções com a copy aprovada e painéis para distribuidoras e transportadoras.
 - Seletor de segmento acessível por teclado, com conteúdo legível também sem JavaScript.
+- Seção Como funciona com três etapas e uma conversa estática, identificada como demonstração conceitual com dados fictícios.
 - Prévia acessível da avaliação em modal, com preparação e cópia de um resumo local.
 - Layout responsivo, fonte Geist local, navegação por teclado e respeito a movimento reduzido.
 
@@ -19,7 +20,8 @@ O frontend não envia solicitações, não persiste dados e não usa CRM, APIs, 
 
     dist/index.html              Página estática
     dist/assets/styles.css       Tokens e estilos responsivos
-    dist/assets/solutions.css    Layout da seção Soluções
+    dist/assets/solutions.css     Layout da seção Soluções
+    dist/assets/how-it-works.css  Layout da seção Como funciona
     dist/assets/main.js          Menu, segmentos e prévia da avaliação
     dist/assets/fonts/           Fonte local do design system
     dist/assets/hero-logistics.webp

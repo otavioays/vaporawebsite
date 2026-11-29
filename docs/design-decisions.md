@@ -1,0 +1,42 @@
+# Direção visual da aba Início
+
+## Referência fornecida
+
+Pacote developer-monetizati-design-system(1).zip. Principais referências:
+
+- design-system.html
+- assets/overview/index.html
+- assets/overview/assets/developer-monetizati.aura.build/ledger.css
+
+Aplicações: container de 1400px; navegação em pill; tipografia Geist leve; hero em duas colunas; contornos brancos discretos; superfícies escuras; espaçamento amplo; animação breve de entrada.
+
+## Adaptação Vapora
+
+- Fundo: #050607.
+- Superfícies: #0B0D0F e #121518.
+- Destaque: #E5FF00.
+- Texto principal: #F5F5F1.
+- Texto secundário: #A5A6AA.
+- Fotografia humana industrial com acento lima; estética de megacorp futurista sem HUDs ou hologramas.
+- Símbolo V vetorial criado para esta prévia, substituível pelo arquivo oficial da marca.
+- Conteúdo da primeira aba aprovado em conversa.
+
+## Ativo fotográfico
+
+Arquivo: dist/assets/hero-logistics.webp.
+
+Original PNG 1586 × 992, gerado com a ferramenta integrada de imagem para esta implementação e convertido para WebP de 118.290 bytes para exibição na página. Uma versão JPEG otimizada é usada como imagem Open Graph. Representação conceitual; não é fotografia de instalações ou clientes da Vapora.
+
+Prompt utilizado:
+
+Use case: ads-marketing. Asset type: premium website hero photograph for Vapora, a Brazilian AI administration company serving distribution and road transport businesses. Create a single wide 16:10 landscape image, cinematic editorial photography with a realistic human presence. A modern Brazilian logistics distribution center at blue hour, seen from a dark elevated mezzanine office through huge industrial glass windows. A real operations manager, casually professional in a dark shirt with one subtle acid-lime safety detail, stands naturally seen from behind or in profile in the right third, quietly looking across the warehouse, loading docks and a few trucks in the background. The person occupies approximately 15% of the frame, not a portrait. Grand industrial architecture, realistic steel, glass, concrete and slightly imperfect surfaces. Deep graphite black and charcoal palette with restrained white practical lighting and exactly one restrained acid yellow/lime architectural accent. Subtle futuristic megacorporation feeling through scale, precision and atmosphere. No text, logos, watermarks, holograms, HUD overlays, robots or RGB neon.
+
+## Comportamento do frontend
+
+Todos os CTAs abrem uma prévia local. A preparação do resumo não dispara requisições nem salva dados no navegador. O texto informa isso antes do preenchimento e depois da preparação. O resumo só vai para a área de transferência quando a pessoa clica em Copiar resumo.
+
+O modal nativo mantém foco e aceita Escape. Fechá-lo devolve o foco ao botão que o abriu. Não há callbacks de envio simulado.
+
+## Publicação futura
+
+Ao implementar o fluxo comercial real, substituir a prévia por uma integração explícita e apresentar confirmação de recebimento somente após a resposta bem-sucedida do backend. A próxima aba pode ser adicionada sem modificar as bases de tipografia, cores e navegação.

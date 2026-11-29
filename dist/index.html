@@ -16,6 +16,7 @@
     <link rel="preload" href="./assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./assets/hero-logistics.webp" as="image" type="image/webp" fetchpriority="high">
     <link rel="stylesheet" href="./assets/styles.css">
+    <link rel="stylesheet" href="./assets/solutions.css">
     <script src="./assets/main.js" defer></script>
   </head>
   <body>
@@ -32,9 +33,9 @@
         </a>
 
         <nav class="nav-links" id="primary-navigation" aria-label="Navegação principal">
-          <a class="nav-link is-current" href="#inicio" aria-current="page">Início</a>
+          <a class="nav-link is-current" href="#inicio" aria-current="location">Início</a>
           <a class="nav-link" href="#rotina">A rotina</a>
-          <a class="nav-link" href="#proposta">Nossa proposta</a>
+          <a class="nav-link" href="#solucoes">Soluções</a>
         </nav>
 
         <div class="navigation-actions">
@@ -63,7 +64,7 @@
           <p class="hero-description entrance">Estamos desenvolvendo a Vapora para assumir rotinas administrativas com agentes de IA. O objetivo é reduzir o custo do trabalho repetitivo e ampliar a capacidade de execução da sua empresa.</p>
           <div class="hero-actions entrance">
             <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
-            <a class="button button-secondary" href="#rotina">Conhecer a proposta</a>
+            <a class="button button-secondary" href="#solucoes">Conhecer a proposta</a>
           </div>
           <p class="hero-note entrance">Conte uma rotina que hoje depende de mensagens,<br class="wide-break"> planilhas e conferências.</p>
         </div>
@@ -134,6 +135,84 @@
             <p class="closing-eyebrow">O próximo passo começa com uma rotina.</p>
             <h2 id="closing-title">Antes da próxima contratação,<br>descubra quais dessas tarefas<br class="wide-break"> podem ser automatizadas.</h2>
           </div>
+          <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
+        </div>
+      </section>
+
+      <section class="solutions section-shell" id="solucoes" aria-labelledby="solutions-title">
+        <div class="solutions-heading">
+          <div class="solutions-intro">
+            <div class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Soluções</span></div>
+            <h2 id="solutions-title">Uma equipe digital para assumir <span>o trabalho que se repete.</span></h2>
+          </div>
+          <div class="solutions-description">
+            <p>A Vapora está sendo criada como um departamento administrativo digital: agentes de IA para executar rotinas definidas, com as regras da sua empresa e acompanhamento em uma plataforma.</p>
+            <p>A contratação será organizada em torno do trabalho assumido: o que entra, quais etapas precisam acontecer e o que deve estar pronto no final.</p>
+          </div>
+        </div>
+
+        <div class="solution-workspace">
+          <div class="solution-switcher">
+            <p class="solution-switcher-label">Rotinas para avaliar na primeira implantação</p>
+            <div class="solution-tabs" id="solution-tabs" role="tablist" aria-label="Tipo de operação" hidden>
+              <button class="solution-tab" id="solution-tab-distribuidoras" type="button" role="tab" aria-selected="true" aria-controls="solution-distribuidoras" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 9-5 9 5v10l-9 5-9-5V7Z"/><path d="m3 7 9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg>
+                <span>Distribuidoras</span>
+              </button>
+              <button class="solution-tab" id="solution-tab-transportadoras" type="button" role="tab" aria-selected="false" aria-controls="solution-transportadoras" tabindex="-1">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h12v12H2V5Zm12 5h4l4 4v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+                <span>Transportadoras</span>
+              </button>
+            </div>
+          </div>
+
+          <article class="solution-panel" id="solution-distribuidoras" aria-labelledby="distribution-title">
+            <div class="solution-panel-copy">
+              <p class="solution-segment-label">Distribuidoras</p>
+              <h3 id="distribution-title">Da mensagem ao pedido conferido.</h3>
+              <p>Onde sua equipe investe mais horas entre receber um pedido e encaminhá-lo para a operação?</p>
+            </div>
+            <ul class="solution-tasks">
+              <li>
+                <h4>Recebimento de pedidos</h4>
+                <p>Organizar informações do cliente e dos itens, usando os dados de cadastro e catálogo disponíveis.</p>
+              </li>
+              <li>
+                <h4>Conferências e pendências</h4>
+                <p>Verificar os campos definidos para a rotina e encaminhar dados incompletos ou condições que exigem aprovação.</p>
+              </li>
+              <li>
+                <h4>Acompanhamento da operação</h4>
+                <p>Reunir status e documentos ligados ao pedido para facilitar a consulta e a resposta ao cliente.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="solution-panel" id="solution-transportadoras" aria-labelledby="transport-title">
+            <div class="solution-panel-copy">
+              <p class="solution-segment-label">Transportadoras</p>
+              <h3 id="transport-title">Cada entrega gera trabalho administrativo. Quanto dele ainda é manual?</h3>
+              <p>Receber informações, conferir documentos, atualizar ocorrências e localizar comprovantes também faz parte da operação.</p>
+            </div>
+            <ul class="solution-tasks">
+              <li>
+                <h4>Solicitações de transporte</h4>
+                <p>Organizar dados de origem, destino, carga e documentos necessários ao processo definido.</p>
+              </li>
+              <li>
+                <h4>Ocorrências e atualizações</h4>
+                <p>Consolidar informações recebidas da operação e encaminhar pendências aos responsáveis.</p>
+              </li>
+              <li>
+                <h4>Comprovantes de entrega</h4>
+                <p>Relacionar documentos à entrega correspondente e identificar o que ainda falta conferir.</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="solutions-invitation">
+          <p>Vamos avaliar qual dessas rotinas faz sentido automatizar primeiro na sua empresa.</p>
           <button class="button button-primary" type="button" data-open-assessment>Avaliar minha operação</button>
         </div>
       </section>

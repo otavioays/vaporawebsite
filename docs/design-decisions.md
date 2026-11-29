@@ -1,4 +1,4 @@
-# Direção visual da aba Início
+# Direção visual do website da Vapora
 
 ## Referência fornecida
 
@@ -40,3 +40,11 @@ O modal nativo mantém foco e aceita Escape. Fechá-lo devolve o foco ao botão 
 ## Publicação futura
 
 Ao implementar o fluxo comercial real, substituir a prévia por uma integração explícita e apresentar confirmação de recebimento somente após a resposta bem-sucedida do backend. A próxima aba pode ser adicionada sem modificar as bases de tipografia, cores e navegação.
+
+## Seção Soluções
+
+A seção seguinte preserva a copy aprovada de Soluções. Um painel por segmento apresenta três rotinas candidatas à avaliação: pedidos, conferências e acompanhamento para distribuidoras; solicitações, ocorrências e comprovantes para transportadoras.
+
+O seletor Distribuidoras / Transportadoras reduz o volume de conteúdo mostrado de uma vez. Os controles aceitam clique, setas esquerda/direita e Home/End. Sem JavaScript, os dois segmentos permanecem visíveis. A navegação identifica a seção em leitura, e Conhecer a proposta passa a levar a Soluções.
+
+O layout mantém tipografia Geist, contornos finos, superfícies escuras e amarelo ácido nos controles. As tarefas são apresentadas como linhas de texto com separadores, sem criar um cartão para cada item. Os CTAs continuam abrindo a avaliação local já documentada.

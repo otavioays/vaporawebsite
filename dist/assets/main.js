@@ -43,6 +43,82 @@ document.addEventListener('keydown', (event) => {
 
 window.matchMedia('(min-width: 761px)').addEventListener('change', closeMenu);
 
+// Keep the current navigation item aligned with the section being read.
+const sectionLinks = Array.from(navigation.querySelectorAll('a[href^="#"]'));
+const navigationSections = sectionLinks.map((link) => document.querySelector(link.getAttribute('href')));
+let navigationUpdateQueued = false;
+
+function updateCurrentSection() {
+  const threshold = window.innerWidth <= 760 ? 120 : 150;
+  let currentIndex = 0;
+  navigationSections.forEach((section, index) => {
+    if (section && section.getBoundingClientRect().top <= threshold) currentIndex = index;
+  });
+  sectionLinks.forEach((link, index) => {
+    const current = index === currentIndex;
+    link.classList.toggle('is-current', current);
+    if (current) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+  navigationUpdateQueued = false;
+}
+
+function scheduleNavigationUpdate() {
+  if (navigationUpdateQueued) return;
+  navigationUpdateQueued = true;
+  window.requestAnimationFrame(updateCurrentSection);
+}
+
+window.addEventListener('scroll', scheduleNavigationUpdate, { passive: true });
+window.addEventListener('resize', scheduleNavigationUpdate);
+window.addEventListener('load', scheduleNavigationUpdate);
+updateCurrentSection();
+
+// Without JavaScript both segments remain readable. With it, tabs share one panel area.
+const solutionTabList = document.querySelector('#solution-tabs');
+if (solutionTabList) {
+  const solutionTabs = Array.from(solutionTabList.querySelectorAll('[role="tab"]'));
+  const solutionPanels = solutionTabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
+
+  function activateSolutionTab(index, moveFocus = false) {
+    solutionTabs.forEach((tab, tabIndex) => {
+      const selected = tabIndex === index;
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      solutionPanels[tabIndex].hidden = !selected;
+    });
+    if (moveFocus) solutionTabs[index].focus();
+  }
+
+  if (solutionTabs.length && solutionPanels.every(Boolean)) {
+    solutionPanels.forEach((panel, index) => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', solutionTabs[index].id);
+      panel.tabIndex = 0;
+    });
+    activateSolutionTab(0);
+    solutionTabList.hidden = false;
+
+    solutionTabList.addEventListener('click', (event) => {
+      const index = solutionTabs.indexOf(event.target.closest('[role="tab"]'));
+      if (index >= 0) activateSolutionTab(index);
+    });
+
+    solutionTabList.addEventListener('keydown', (event) => {
+      const index = solutionTabs.indexOf(event.target.closest('[role="tab"]'));
+      if (index < 0) return;
+      let nextIndex;
+      if (event.key === 'ArrowRight') nextIndex = (index + 1) % solutionTabs.length;
+      else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + solutionTabs.length) % solutionTabs.length;
+      else if (event.key === 'Home') nextIndex = 0;
+      else if (event.key === 'End') nextIndex = solutionTabs.length - 1;
+      else return;
+      event.preventDefault();
+      activateSolutionTab(nextIndex, true);
+    });
+  }
+}
+
 document.querySelectorAll('[data-open-assessment]').forEach((button) => {
   button.addEventListener('click', () => {
     dialogOpener = button;

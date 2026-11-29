@@ -56,3 +56,13 @@ A terceira seção conserva a copy aprovada e apresenta a execução proposta em
 A conversa com a Vapora é uma ilustração estática da central de comando. O rótulo Demonstração conceitual · Dados fictícios permanece dentro do mesmo quadro, antes das mensagens. Os números da conversa pertencem somente ao exemplo, e a seção não ativa chat, microfone ou integração operacional.
 
 O fechamento explica como serão definidas as regras, as aprovações e o acompanhamento das pendências. O novo link Como funciona entra na navegação existente; a chamada para avaliação reutiliza o modal local.
+
+## Seção Economia
+
+A quarta seção preserva a copy aprovada e separa três critérios de avaliação: horas manuais, capacidade com a estrutura atual e redução efetiva de despesas. A explicação considera a implantação e o custo recorrente em períodos comparáveis, sem apresentar valores, percentuais de economia ou resultados não medidos.
+
+O layout editorial reúne a explicação à esquerda e os três resultados a avaliar em linhas à direita. O convite final pede uma tarefa real e reutiliza a avaliação local existente. A nota sobre avaliar os resultados separadamente permanece visível abaixo dele.
+
+O menu passa a seguir as seções principais aprovadas: Início, Soluções, Como funciona e Economia. A descrição da rotina manual permanece na primeira seção da narrativa, com a âncora rotina preservada.
+
+O destaque de navegação também reconhece o fim da página, para identificar a última seção mesmo quando uma janela alta impede que seu topo alcance a linha de ativação do menu.

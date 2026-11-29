@@ -54,6 +54,9 @@ function updateCurrentSection() {
   navigationSections.forEach((section, index) => {
     if (section && section.getBoundingClientRect().top <= threshold) currentIndex = index;
   });
+  // A short final section can reach the end of the page before crossing the threshold.
+  const atPageEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  if (atPageEnd) currentIndex = navigationSections.length - 1;
   sectionLinks.forEach((link, index) => {
     const current = index === currentIndex;
     link.classList.toggle('is-current', current);

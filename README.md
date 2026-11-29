@@ -1,6 +1,6 @@
 # Vapora website
 
-Frontend das seções **Início**, **Soluções** e **Como funciona** da Vapora, para distribuidoras e transportadoras.
+Frontend das seções **Início**, **Soluções**, **Como funciona** e **Economia** da Vapora, para distribuidoras e transportadoras.
 
 ## Escopo desta versão
 
@@ -11,6 +11,7 @@ Frontend das seções **Início**, **Soluções** e **Como funciona** da Vapora,
 - Seção Soluções com a copy aprovada e painéis para distribuidoras e transportadoras.
 - Seletor de segmento acessível por teclado, com conteúdo legível também sem JavaScript.
 - Seção Como funciona com três etapas e uma conversa estática, identificada como demonstração conceitual com dados fictícios.
+- Seção Economia com critérios para avaliar horas manuais, capacidade e redução efetiva de despesas.
 - Prévia acessível da avaliação em modal, com preparação e cópia de um resumo local.
 - Layout responsivo, fonte Geist local, navegação por teclado e respeito a movimento reduzido.
 
@@ -18,16 +19,17 @@ O frontend não envia solicitações, não persiste dados e não usa CRM, APIs, 
 
 ## Estrutura
 
-    dist/index.html              Página estática
-    dist/assets/styles.css       Tokens e estilos responsivos
+    dist/index.html               Página estática
+    dist/assets/styles.css        Tokens e estilos responsivos
     dist/assets/solutions.css     Layout da seção Soluções
     dist/assets/how-it-works.css  Layout da seção Como funciona
-    dist/assets/main.js          Menu, segmentos e prévia da avaliação
-    dist/assets/fonts/           Fonte local do design system
+    dist/assets/economy.css       Layout da seção Economia
+    dist/assets/main.js           Menu, segmentos e prévia da avaliação
+    dist/assets/fonts/            Fonte local do design system
     dist/assets/hero-logistics.webp
     dist/assets/vapora-mark.svg
-    docs/design-decisions.md     Adaptação do DS e direção visual
-    .openai/hosting.json          Configuração da prévia hospedada
+    docs/design-decisions.md      Adaptação do DS e direção visual
+    .openai/hosting.json           Configuração da prévia hospedada
 
 ## Executar localmente
 
@@ -53,4 +55,4 @@ Endereço público: https://otavioays.github.io/vaporawebsite/
 
 O design system fornecido, Ledger, orienta tipografia, proporções, navegação, contornos, raios e espaçamento. A paleta foi adaptada à Vapora: preto, branco e amarelo ácido. A implementação não depende do CDN Tailwind, do runtime UnicornStudio nem dos dados de demonstração do template.
 
-As demais seções serão implementadas em etapas posteriores. O menu atual aponta somente para conteúdo existente, e Conhecer a proposta leva a Soluções.
+As demais seções serão implementadas em etapas posteriores. O menu atual reúne as seções Início, Soluções, Como funciona e Economia. O bloco sobre a rotina manual faz parte de Início, e Conhecer a proposta leva a Soluções.
